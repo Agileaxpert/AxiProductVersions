@@ -295,6 +295,21 @@
         "06"
       ],
       "Category": "Enterprise"
+    },
+    {
+      "ProductName": "New Product 06",
+      "ProductDescription": "This is prod6",
+      "ProductVersion": "4",
+      "ProductAuthor": "admin",
+      "ProductCreatedOn": "2026-12-02T07:32:19Z",
+      "Icon": "shopping_cart",
+      "ColorClass": "orange",
+      "Tags": [
+        "New",
+        "Product",
+        "06"
+      ],
+      "Category": "Enterprise"
     }
   ]
 }
