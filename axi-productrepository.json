@@ -280,6 +280,21 @@
         "PrdPushTest"
       ],
       "Category": "Enterprise"
+    },
+    {
+      "ProductName": "New Product 06",
+      "ProductDescription": "This is prod6",
+      "ProductVersion": "3",
+      "ProductAuthor": "admin",
+      "ProductCreatedOn": "2026-12-02T07:25:42Z",
+      "Icon": "shopping_cart",
+      "ColorClass": "orange",
+      "Tags": [
+        "New",
+        "Product",
+        "06"
+      ],
+      "Category": "Enterprise"
     }
   ]
 }
