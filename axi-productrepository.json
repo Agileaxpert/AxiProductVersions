@@ -325,6 +325,21 @@
         "07"
       ],
       "Category": "Enterprise"
+    },
+    {
+      "ProductName": "New Product 07",
+      "ProductDescription": "This is Product 7",
+      "ProductVersion": "2",
+      "ProductAuthor": "admin",
+      "ProductCreatedOn": "2026-12-03T07:01:05Z",
+      "Icon": "shopping_cart",
+      "ColorClass": "orange",
+      "Tags": [
+        "New",
+        "Product",
+        "07"
+      ],
+      "Category": "Enterprise"
     }
   ]
 }
