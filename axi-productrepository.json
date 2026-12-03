@@ -369,6 +369,20 @@
         "ERP"
       ],
       "Category": "Enterprise"
+    },
+    {
+      "ProductName": "A-PrdVrCloudTest01",
+      "ProductDescription": "",
+      "ProductVersion": "1",
+      "ProductAuthor": "admin",
+      "ProductCreatedOn": "2026-12-03T07:16:02Z",
+      "Icon": "shopping_cart",
+      "ColorClass": "orange",
+      "Tags": [
+        "A",
+        "PrdVrCloudTest01"
+      ],
+      "Category": "Enterprise"
     }
   ]
 }
