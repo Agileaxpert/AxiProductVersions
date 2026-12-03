@@ -354,6 +354,21 @@
         "PrdVrCloudTest"
       ],
       "Category": "Enterprise"
+    },
+    {
+      "ProductName": "My Cloud ERP",
+      "ProductDescription": "My Cloud ERP",
+      "ProductVersion": "2",
+      "ProductAuthor": "admin",
+      "ProductCreatedOn": "2026-12-03T07:13:52Z",
+      "Icon": "shopping_cart",
+      "ColorClass": "orange",
+      "Tags": [
+        "My",
+        "Cloud",
+        "ERP"
+      ],
+      "Category": "Enterprise"
     }
   ]
 }
