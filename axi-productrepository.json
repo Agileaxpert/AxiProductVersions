@@ -340,6 +340,20 @@
         "07"
       ],
       "Category": "Enterprise"
+    },
+    {
+      "ProductName": "A-PrdVrCloudTest",
+      "ProductDescription": "",
+      "ProductVersion": "1",
+      "ProductAuthor": "admin",
+      "ProductCreatedOn": "2026-12-03T07:13:34Z",
+      "Icon": "shopping_cart",
+      "ColorClass": "orange",
+      "Tags": [
+        "A",
+        "PrdVrCloudTest"
+      ],
+      "Category": "Enterprise"
     }
   ]
 }
