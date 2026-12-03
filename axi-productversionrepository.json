@@ -30,6 +30,21 @@
         "1"
       ],
       "Category": "Enterprise"
+    },
+    {
+      "ProductName": "New-Prod-2",
+      "ProductDescription": "This is new prod2",
+      "ProductVersion": "1",
+      "ProductAuthor": "admin",
+      "ProductCreatedOn": "2026-12-03T09:52:36Z",
+      "Icon": "shopping_cart",
+      "ColorClass": "orange",
+      "Tags": [
+        "New",
+        "Prod",
+        "2"
+      ],
+      "Category": "Enterprise"
     }
   ]
 }
