@@ -1,0 +1,20 @@
+{
+  "ManagerType": "Productversion",
+  "Products": [
+    {
+      "ProductName": "New-Prod-1",
+      "ProductDescription": "",
+      "ProductVersion": "1",
+      "ProductAuthor": "admin",
+      "ProductCreatedOn": "2026-12-03T09:51:51Z",
+      "Icon": "shopping_cart",
+      "ColorClass": "orange",
+      "Tags": [
+        "New",
+        "Prod",
+        "1"
+      ],
+      "Category": "Enterprise"
+    }
+  ]
+}
