@@ -90,6 +90,22 @@
         "2"
       ],
       "Category": "Enterprise"
+    },
+    {
+      "ProductName": "ERP Product Verison 001",
+      "ProductDescription": "ERP Product Verison 001",
+      "ProductVersion": "1",
+      "ProductAuthor": "admin",
+      "ProductCreatedOn": "2026-12-04T04:50:52Z",
+      "Icon": "shopping_cart",
+      "ColorClass": "orange",
+      "Tags": [
+        "ERP",
+        "Product",
+        "Verison",
+        "001"
+      ],
+      "Category": "Enterprise"
     }
   ]
 }
