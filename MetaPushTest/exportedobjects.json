@@ -3,5 +3,9 @@
     "tstruct": "Country Master Check (cmc),State Master Check (smc),Department Master Check (DEPC),Employee Master Check (empc)",
     "iview": ""
   },
-  "latest": "version1"
+  "latest": "version2",
+  "version2": {
+    "tstruct": "Employee Master Check (empc)",
+    "iview": "Employee Master iview (eivw)"
+  }
 }
