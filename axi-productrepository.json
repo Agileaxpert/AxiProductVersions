@@ -449,6 +449,19 @@
         "MetaPushTest"
       ],
       "Category": "Enterprise"
+    },
+    {
+      "ProductName": "PushTestWithMeta",
+      "ProductDescription": "",
+      "ProductVersion": "1",
+      "ProductAuthor": "karthik",
+      "ProductCreatedOn": "2026-12-10T10:20:29Z",
+      "Icon": "shopping_cart",
+      "ColorClass": "orange",
+      "Tags": [
+        "PushTestWithMeta"
+      ],
+      "Category": "Enterprise"
     }
   ]
 }
