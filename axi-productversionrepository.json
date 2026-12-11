@@ -136,6 +136,21 @@
         "08"
       ],
       "Category": "Enterprise"
+    },
+    {
+      "ProductName": "New Product 08",
+      "ProductDescription": "This is new-prod-08",
+      "ProductVersion": "2",
+      "ProductAuthor": "admin",
+      "ProductCreatedOn": "2026-12-11T10:58:39Z",
+      "Icon": "shopping_cart",
+      "ColorClass": "orange",
+      "Tags": [
+        "New",
+        "Product",
+        "08"
+      ],
+      "Category": "Enterprise"
     }
   ]
 }
