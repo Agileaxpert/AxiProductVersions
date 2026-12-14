@@ -211,6 +211,21 @@
         "12"
       ],
       "Category": "Enterprise"
+    },
+    {
+      "ProductName": "New Product 13",
+      "ProductDescription": "This is New Prod 13",
+      "ProductVersion": "1",
+      "ProductAuthor": "admin",
+      "ProductCreatedOn": "2026-12-14T13:21:58Z",
+      "Icon": "shopping_cart",
+      "ColorClass": "orange",
+      "Tags": [
+        "New",
+        "Product",
+        "13"
+      ],
+      "Category": "Enterprise"
     }
   ]
 }
