@@ -3,9 +3,12 @@
     "tstruct": "Send task (send),Client Master (clien),Cancel Leave (leavc),Leave Request (Leave),Close Task (close)",
     "iview": "Task History (history),Customer Wise Summary (custwise)"
   },
-  "latest": "version2",
+  "latest": "version3",
   "version2": {
     "tstruct": "Client Master (clien),Cancel Leave (leavc),Leave Request (Leave),List of holidays (listh)",
     "iview": "Partner wise summary (partwise),Task History (history),Customer Wise Summary (custwise)"
+  },
+  "version3": {
+    "tstruct": "Leave Request (Leave)"
   }
 }
