@@ -196,6 +196,21 @@
         "11"
       ],
       "Category": "Enterprise"
+    },
+    {
+      "ProductName": "New Product 12",
+      "ProductDescription": "This is New Product 12",
+      "ProductVersion": "1",
+      "ProductAuthor": "admin",
+      "ProductCreatedOn": "2026-12-14T13:10:52Z",
+      "Icon": "shopping_cart",
+      "ColorClass": "orange",
+      "Tags": [
+        "New",
+        "Product",
+        "12"
+      ],
+      "Category": "Enterprise"
     }
   ]
 }
