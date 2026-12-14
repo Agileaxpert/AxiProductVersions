@@ -1,0 +1,7 @@
+{
+  "version1": {
+    "tstruct": "Axi Item Master (axitm),City Master Check Test (cimct),Employee Master Check (empc),Department Master Check (DEPC),State Master Check Test (smct),Edit Validation Issue (editv)",
+    "iview": "Column freeze issue test for hidden column (cfit),Subtotal Latest Iview 1 (shubvw),Pending Site Visit Request (pendsite),pivot with params (Pivotivi)"
+  },
+  "latest": "version1"
+}
