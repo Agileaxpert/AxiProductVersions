@@ -3,5 +3,9 @@
     "tstruct": "Axi Currency Master (axcur),WorkFlow PEG (wffm),SmokeTest53 (SM53N),Axput Check Test (axpct),Developer Options (axstc)",
     "iview": "Iview Form Loading Test Rel 38 (ivflr38),MPCO pivot issue Rel 38 (pivotmpc),iview with decimal comma (testcomm),iview7test (Iview7te)"
   },
-  "latest": "version1"
+  "latest": "version2",
+  "version2": {
+    "tstruct": "smokemar26_10 (smar1),Purchase Request (prrqt),AxImport (aximp),AxPut All Fields (axput),Data and time axlist (dtimd),Time Sheet Entry (times)",
+    "iview": "Customer Wise Employee Summary (CUSTEMP),Orbit Next Timesheet (Orbitnex),Day Wise Time Sheet (daywise),Team Wise TimeSheet Summary (TeamWise)"
+  }
 }
