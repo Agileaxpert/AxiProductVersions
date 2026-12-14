@@ -1,0 +1,7 @@
+{
+  "version1": {
+    "tstruct": "Axi Currency Master (axcur),WorkFlow PEG (wffm),SmokeTest53 (SM53N),Axput Check Test (axpct),Developer Options (axstc)",
+    "iview": "Iview Form Loading Test Rel 38 (ivflr38),MPCO pivot issue Rel 38 (pivotmpc),iview with decimal comma (testcomm),iview7test (Iview7te)"
+  },
+  "latest": "version1"
+}
