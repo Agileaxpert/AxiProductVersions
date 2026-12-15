@@ -1,0 +1,7 @@
+{
+  "version1": {
+    "tstruct": "Leave Master (Leavm),Send task (send),Sales Order (sor),Sales Issue (salis),Close Task (close)",
+    "iview": "Merge Column Test Iview Rel37 New (mct73),iviewjan26_9 (ijan26_9),Merge With Prior Rel39 (mwpct)"
+  },
+  "latest": "version1"
+}
